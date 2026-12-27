@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "ornek", "runtimeExecutable": "node", "runtimeArgs": ["src/server.js", "--ornek", "--acma"], "port": 4322 }
+  ]
+}

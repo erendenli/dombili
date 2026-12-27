@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+data/private/
+node_modules/
+*.log
+video/.ses/
+video/assets/ses*.wav
+video/.hyperframes/

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="assets/gsap.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #dfe3f0; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #dfe3f0; color: #3d4860; font-family: "Segoe UI", sans-serif; }
+.scene { position: absolute; inset: 0; }
+.words { display: flex; flex-direction: column; justify-content: center; padding: 0 180px; }
+h1, h2, .nums b, .cap { font-family: Bahnschrift, "Segoe UI", sans-serif; }
+.words h2 { font-size: 72px; font-weight: 600; }
+.words p { font-size: 42px; line-height: 1.4; margin-top: 44px; }
+.red { background: #ab4b62; color: #fff; flex-direction: row; align-items: center; justify-content: center; gap: 90px; padding: 0 130px; }
+.red h1 { font-size: 124px; line-height: 1.08; font-weight: 700; }
+.red .yazi { width: 880px; } .red p { font-size: 46px; margin-top: 34px; }
+.logo { width: 680px; height: 680px; flex: none; overflow: visible; }
+.frame { position: absolute; left: 200px; top: 44px; width: 1520px; height: 855px; border-radius: 14px; overflow: hidden; background: #f6f5fa; box-shadow: 0 18px 50px rgba(61, 72, 96, .22); }
+.cam { position: absolute; left: 0; top: 0; width: 1520px; height: 855px; transform-origin: 0 0; }
+.cam img { position: absolute; left: 0; top: 0; width: 1520px; height: 855px; display: block; }
+.tik { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; border: 5px solid #ab4b62; background: rgba(171, 75, 98, .28); }
+.cap { position: absolute; left: 0; right: 0; bottom: 58px; text-align: center; font-size: 54px; font-weight: 600; line-height: 1.3; }
+.nums { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; margin-top: 64px; max-width: 1500px; }
+.nums b { display: block; font-size: 200px; line-height: 1; color: #3c755f; } .nums span { font-size: 42px; display: block; margin-top: 22px; }
+.nums .old b { color: #ab4b62; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__SURE__" data-width="1920" data-height="1080">
+  <audio id="music" src="assets/ses.wav" data-start="0" data-duration="__SURE__" data-track-index="9" data-volume="1"></audio>
+__SAHNELER__</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const enter = (sel, at, d = 0.6) => tl.fromTo(sel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: d, ease: 'power3.out' }, at);
+const cut = (id, at) => tl.fromTo(id, { yPercent: 0, opacity: 1 }, { yPercent: -10, opacity: 0, duration: 0.6, ease: 'power2.inOut', immediateRender: false }, at);
+const slide = (id, at) => tl.fromTo(id, { yPercent: 14, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.6, ease: 'power2.out' }, at);
+const swap = (id, at, d = 0.4) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d }, at);
+// Uygulama ekranındaki (x, y) noktasını kareye ortalayıp yaklaşır.
+const yer = (k, x, y) => ({ scale: k, x: Math.min(0, Math.max(1520 * (1 - k), 760 - x * 1.1875 * k)), y: Math.min(0, Math.max(855 * (1 - k), 427.5 - y * 1.1875 * k)) });
+const cam = (id, at, once, sonra, d = 1.2) => tl.fromTo(id, yer(...once), { ...yer(...sonra), duration: d, ease: 'power2.inOut', immediateRender: false }, at);
+const tikla = (id, at) => { tl.fromTo(id, { opacity: 0, scale: 2.2 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'power2.out' }, at); tl.to(id, { scale: 0.7, duration: 0.12, yoyo: true, repeat: 1 }, at + 0.5); tl.to(id, { opacity: 0, duration: 0.2 }, at + 0.85); };
+const zilCal = (id, at) => {
+  const don = (sel, org, aci) => aci.forEach((a, i) => tl.fromTo(`${id} ${sel}`, { rotation: i ? aci[i - 1] : 0, svgOrigin: org }, { rotation: a, svgOrigin: org, duration: 0.25, ease: 'sine.inOut', immediateRender: false }, at + i * 0.25));
+  don('.kol', '158 134', [-4, 4, -4, 4, -4, 4, -2, 0]); don('.zil', '184 88', [18, -18, 18, -18, 18, -18, 8, 0]); don('.dil', '184 112', [-14, 14, -14, 14, -14, 14, -6, 0]);
+  tl.fromTo(`${id} .ses`, { opacity: 0 }, { opacity: 1, duration: 0.15 }, at + 0.1); tl.to(`${id} .ses`, { opacity: 0, duration: 0.3 }, at + 1.7);
+};
+__HAREKET__window.__timelines.main = tl;
+</script>
+</body>
+</html>

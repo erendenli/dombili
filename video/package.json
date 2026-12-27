@@ -1,0 +1,19 @@
+{
+  "name": "dombili-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node capture.js && .ses\\Scripts\\python -X utf8 seslendir.py ornek assets && node yap.js && node music.js",
+    "render": "node render.js",
+    "gercek": "node capture.js --gercek && node kayit.js --yerlestir --gercek && node yap.js --gercek && node music.js --gercek && node render.js --gercek",
+    "kayit": "node kayit.js",
+    "sesimle": "node capture.js && node kayit.js --yerlestir && node yap.js && node music.js && node render.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.69",
+    "playwright-core": "^1.66.1"
+  }
+}

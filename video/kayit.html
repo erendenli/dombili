@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Dombili ses kaydı</title>
+<style>
+body { font: 18px/1.5 "Segoe UI", sans-serif; background: #f6f5fa; color: #3d4860; max-width: 760px; margin: 0 auto; padding: 28px 20px; }
+#metin { font-size: 34px; line-height: 1.35; font-weight: 600; min-height: 140px; margin: 14px 0 22px; }
+button { font: inherit; font-weight: 600; padding: 12px 22px; border-radius: 12px; border: 1px solid #a9b2c9; background: #fff; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid #8fa3cf; } button:disabled { opacity: .45; cursor: default; }
+#kayit { background: #ab4b62; color: #fff; border-color: #ab4b62; min-width: 210px; } #kayit.acik { background: #3d4860; border-color: #3d4860; }
+.sira { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; } audio { width: 100%; margin: 20px 0; }
+#seviye { height: 12px; border-radius: 6px; background: #dfe3f0; overflow: hidden; margin: 18px 0; } #seviye i { display: block; height: 100%; width: 0; background: #3c755f; }
+#uyari { background: #fbe4e8; color: #8c2f45; padding: 12px 16px; border-radius: 10px; font-weight: 600; } #uyari:empty { display: none; }
+#liste { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; } #liste button { padding: 6px 13px; } #liste .var { background: #d7ebe0; } #liste [aria-current] { border: 2px solid #3d4860; }
+</style>
+<h1>Ses kaydı</h1>
+<p>Sessiz bir yerde, mikrofona bir karış uzaktan okuyun. İlk kayıtta tarayıcı mikrofon izni ister.</p>
+<div id="no"></div><div id="metin"></div>
+<div class="sira"><button id="kayit">Kaydı başlat</button><button id="geri">Önceki</button><button id="ileri">Sonraki</button></div>
+<div id="seviye"><i></i></div><p id="uyari" role="alert"></p><p id="durum" role="status"></p><audio id="dinle" controls hidden></audio>
+<div id="liste"></div>
+<script>
+const $ = (i) => document.getElementById(i); let L = [], n = 0, kaydeden = null, akis = null, tepe = 0
+const ciz = () => {
+  $('no').textContent = `Cümle ${n + 1} / ${L.length}`; $('metin').textContent = L[n].metin
+  $('geri').disabled = !n || !!kaydeden; $('ileri').disabled = n === L.length - 1 || !!kaydeden
+  $('kayit').textContent = kaydeden ? 'Kaydı bitir' : L[n].var ? 'Yeniden kaydet' : 'Kaydı başlat'; $('kayit').classList.toggle('acik', !!kaydeden)
+  $('dinle').hidden = !L[n].var || !!kaydeden; if (!$('dinle').hidden) $('dinle').src = `/ses/${n}?`.slice(0, -1) + '#' + Date.now(); else $('dinle').pause()
+  $('liste').replaceChildren(...L.map((x, i) => { const b = document.createElement('button'); b.textContent = i + 1; b.className = x.var ? 'var' : ''; b.disabled = !!kaydeden; b.setAttribute('aria-label', `Cümle ${i + 1}${x.var ? ', kaydedildi' : ''}`); if (i === n) b.setAttribute('aria-current', 'true'); b.onclick = () => { n = i; ciz() }; return b }))
+  const kalan = L.filter((x) => !x.var).length
+  $('durum').textContent = kaydeden ? 'Kaydediliyor, okuyun.' : kalan ? `${kalan} cümle kaldı.` : 'Hepsi kaydedildi. Claude’a “kayıt bitti” yazın.'
+}
+const HATA = {
+  NotAllowedError: 'Mikrofon izni verilmedi. Adres çubuğunun solundaki simgeye basın, Mikrofon’u “İzin ver” yapın, sayfayı yenileyin. Bu sayfayı Claude’un içinde açtıysanız Chrome’da açın.',
+  NotFoundError: 'Mikrofon bulunamadı. Mikrofonlu bir kulaklık takıp sayfayı yenileyin.',
+  NotReadableError: 'Mikrofonu başka bir program kullanıyor. Teams gibi programları kapatıp yeniden deneyin.',
+}
+const baslat = async () => {
+  $('uyari').textContent = ''; $('durum').textContent = 'Mikrofon açılıyor. Tarayıcı izin isterse “İzin ver”e basın.'
+  if (!akis) {
+    akis = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true } })
+    const c = new AudioContext(), a = c.createAnalyser(), d = new Float32Array(1024); c.createMediaStreamSource(akis).connect(a)
+    setInterval(() => { a.getFloatTimeDomainData(d); const r = Math.sqrt(d.reduce((t, x) => t + x * x, 0) / d.length); tepe = Math.max(tepe, r); $('seviye').firstChild.style.width = Math.min(100, r * 500) + '%' }, 80)
+  }
+  tepe = 0; const p = []; kaydeden = new MediaRecorder(akis, { mimeType: 'audio/webm;codecs=opus', audioBitsPerSecond: 128000 })
+  kaydeden.ondataavailable = (e) => p.push(e.data)
+  kaydeden.onstop = async () => {
+    kaydeden = null
+    try { const y = await fetch(`/ses/${n}`, { method: 'POST', body: new Blob(p) }); if (!y.ok) throw 0; L[n].var = true; ciz(); if (tepe < 0.005) $('uyari').textContent = 'Kayıt saklandı ama ses neredeyse duyulmuyor. Mikrofonun kapalı olmadığına bakıp yeniden kaydedin.' }
+    catch { ciz(); $('uyari').textContent = 'Kayıt bilgisayara yazılamadı. Claude’a “kayıt saklanamadı” yazın.' }
+  }
+  kaydeden.start(); ciz()
+}
+$('kayit').onclick = () => kaydeden ? kaydeden.stop() : baslat().catch((e) => { kaydeden = null; ciz(); $('uyari').textContent = HATA[e.name] ?? `Kayıt başlamadı (${e.name}). Bu yazıyı Claude’a iletin.` })
+$('geri').onclick = () => { n--; ciz() }; $('ileri').onclick = () => { n++; ciz() }
+fetch('/metinler').then((y) => y.json()).then((l) => { L = l; n = Math.max(0, l.findIndex((x) => !x.var)); ciz() })
+</script>
+</html>

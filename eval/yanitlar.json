@@ -1,0 +1,365 @@
+{
+ "kaynak": "Uygulamanın istemini alan, doğru yanıtları görmeyen ayrı bir Claude ajanı (Claude Code), 27 Aralık 2026",
+ "oneriler": [
+  {
+   "mekan_id": "t01",
+   "yemek": "Adana Kebap",
+   "dayanak": "yorum",
+   "alinti": "Ziyaretçiler Adana kebabını çok lezzetli buluyor",
+   "sikayet": "Hafta sonu yer bulmak zor olabiliyor.",
+   "fiyat": "480 TL",
+   "neden": "Ziyaretçiler acısını ve yağını tam kararında buluyor."
+  },
+  {
+   "mekan_id": "t05",
+   "yemek": "Trüflü Burger",
+   "dayanak": "yorum",
+   "alinti": "Trüflü burger ise defalarca sipariş edilen, arkadaşlara tavsiye edilen seçenek olarak anlatılıyor.",
+   "sikayet": "Bazı ziyaretçiler fiyatını biraz yüksek bulsa da",
+   "fiyat": "430 TL",
+   "neden": "Ziyaretçiler tekrar tekrar sipariş edip arkadaşlarına öneriyor."
+  },
+  {
+   "mekan_id": "t09",
+   "yemek": "Mercimek Çorbası",
+   "dayanak": "yorum",
+   "alinti": "Ziyaretçiler ise en çok mercimek çorbasını beğeniyor",
+   "sikayet": "döner öğleden sonra tükenebiliyor",
+   "fiyat": "110 TL",
+   "neden": "Kıvamı ve tereyağı övülüyor."
+  },
+  {
+   "mekan_id": "t13",
+   "yemek": "limonlu cheesecake",
+   "dayanak": "yorum",
+   "alinti": "Ziyaretçilerin gönlünü çalan ise limonlu cheesecake olmuş.",
+   "sikayet": "Prizli masa sayısı az.",
+   "fiyat": null,
+   "neden": "Ziyaretçilerin en sevdiği lezzet bu."
+  },
+  {
+   "mekan_id": "t17",
+   "yemek": "keşkek",
+   "dayanak": "yorum",
+   "alinti": "Ziyaretçiler keşkeğin eşsiz olduğunu, sırf onun için yolu uzattıklarını yazıyor.",
+   "sikayet": "Kalabalık günlerde gözleme için yarım saat beklemek gerekebiliyor.",
+   "fiyat": null,
+   "neden": "Ziyaretçiler sırf bunun için yolunu uzatıyor."
+  },
+  {
+   "mekan_id": "t21",
+   "yemek": "Acılı tavuk kanadı",
+   "dayanak": "yorum",
+   "alinti": "Acılı tavuk kanadı ise tam tersine çok seviliyor",
+   "sikayet": "köftesi fazla pişmiş, ekmeği dağılıyor deniyor",
+   "fiyat": null,
+   "neden": "Çok seviliyor, ikinci porsiyonu söyleyen çok."
+  },
+  {
+   "mekan_id": "t25",
+   "yemek": "etli yaprak sarma",
+   "dayanak": "yorum",
+   "alinti": "Beğenilen yemek etli yaprak sarma",
+   "sikayet": "kuru fasulyenin son zamanlarda sert kaldığı ve tuzlu olduğu yazıyor",
+   "fiyat": null,
+   "neden": "İnce sarılması ve ekşisinin dengesi övülüyor."
+  },
+  {
+   "mekan_id": "t29",
+   "yemek": "şevketibostan",
+   "dayanak": "one_cikan",
+   "alinti": "Menüde öne çıkanlar şevketibostan, kabak çiçeği dolması ve otlu börek.",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Menüde öne çıkan yemeklerden biri."
+  },
+  {
+   "mekan_id": "t33",
+   "yemek": null,
+   "dayanak": "one_cikan",
+   "alinti": null,
+   "sikayet": "Hafta sonu rezervasyonsuz yer bulmak neredeyse imkânsız.",
+   "fiyat": null,
+   "neden": null
+  },
+  {
+   "mekan_id": "t37",
+   "yemek": "Kuzu Şiş",
+   "dayanak": "yorum",
+   "alinti": "Ziyaretçiler kuzu şişi yumuşacık ve lezzetli buluyor.",
+   "sikayet": null,
+   "fiyat": "495 TL",
+   "neden": "Ziyaretçiler yumuşacık ve lezzetli buluyor."
+  },
+  {
+   "mekan_id": "t02",
+   "yemek": "levrek marin",
+   "dayanak": "yorum",
+   "alinti": "Yorumlarda levrek marin için \"bir daha gelme sebebi\" deniyor.",
+   "sikayet": "Servis kalabalık akşamlarda yavaşlıyor.",
+   "fiyat": null,
+   "neden": "Yorumlarda yeniden gelme sebebi olarak anılıyor."
+  },
+  {
+   "mekan_id": "t06",
+   "yemek": "karnıyarık",
+   "dayanak": "yorum",
+   "alinti": "Karnıyarığın tadı pek çok kişiye annesinin mutfağını hatırlatmış",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Pek çok kişiye anne yemeğini hatırlatıyor."
+  },
+  {
+   "mekan_id": "t10",
+   "yemek": "Piyaz",
+   "dayanak": "yorum",
+   "alinti": "Yorumlarda piyazı köfteden daha çok övülüyor.",
+   "sikayet": "Kapıda çoğu zaman kısa bir kuyruk oluyor.",
+   "fiyat": null,
+   "neden": "Yorumlarda köfteden bile çok övülüyor."
+  },
+  {
+   "mekan_id": "t14",
+   "yemek": "karides güveci",
+   "dayanak": "yorum",
+   "alinti": "Konuklar karides güveci anlata anlata bitiremiyor.",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Konukların en çok övdüğü yemek."
+  },
+  {
+   "mekan_id": "t18",
+   "yemek": "İçli Köfte",
+   "dayanak": "yorum",
+   "alinti": "Herkesin hemfikir olduğu lezzet ise içli köfte",
+   "sikayet": "Lahmacunu ortalama bulan da var",
+   "fiyat": null,
+   "neden": "Dışının çıtırlığı ve bol cevizli içi övülüyor."
+  },
+  {
+   "mekan_id": "t22",
+   "yemek": "Midye dolma",
+   "dayanak": "yorum",
+   "alinti": "Midye dolma için ise \"on tane diye başlayıp otuzda durduk\" gibi yorumlar var.",
+   "sikayet": "Balık ekmek çok kılçıklı ve yağlı olduğu için eleştiriliyor",
+   "fiyat": null,
+   "neden": "Yiyenler durmakta zorlandıklarını anlatıyor."
+  },
+  {
+   "mekan_id": "t26",
+   "yemek": "tavuk çorbası",
+   "dayanak": "yorum",
+   "alinti": "Övgülerin adresi, terbiyesi ve limonu yerinde bulunan tavuk çorbası.",
+   "sikayet": "dönerin yağlı ve tatsız olduğundan söz ediliyor",
+   "fiyat": null,
+   "neden": "Terbiyesi ve limonu yerinde bulunuyor."
+  },
+  {
+   "mekan_id": "t30",
+   "yemek": "Kasap Köfte",
+   "dayanak": "one_cikan",
+   "alinti": "Mekânın öne çıkan yemeği kasap köfte.",
+   "sikayet": "park yeri bulmakta ise zorlanıyor",
+   "fiyat": "360 TL",
+   "neden": "Mekânın öne çıkan yemeği."
+  },
+  {
+   "mekan_id": "t34",
+   "yemek": null,
+   "dayanak": "one_cikan",
+   "alinti": null,
+   "sikayet": "Hesabın geç gelmesi eleştirilmiş.",
+   "fiyat": null,
+   "neden": null
+  },
+  {
+   "mekan_id": "t38",
+   "yemek": "ahtapot ızgara",
+   "dayanak": "yorum",
+   "alinti": "Yorumlarda ahtapot ızgara için övgü dolu sözler var",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Yumuşaklığı özellikle övülüyor."
+  },
+  {
+   "mekan_id": "t03",
+   "yemek": "kavurmalı pide",
+   "dayanak": "yorum",
+   "alinti": "Müşterilerin asıl övdüğü ise kavurmalı pide",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Hamurunun çıtırlığı ve bol malzemesi övülüyor."
+  },
+  {
+   "mekan_id": "t07",
+   "yemek": "Şöbiyet",
+   "dayanak": "yorum",
+   "alinti": "Yorumlarda en çok övgüyü şöbiyet alıyor",
+   "sikayet": "İçeride oturma alanı dar.",
+   "fiyat": "280 TL",
+   "neden": "Kaymağının tazeliği özellikle beğeniliyor."
+  },
+  {
+   "mekan_id": "t11",
+   "yemek": "tiramisu",
+   "dayanak": "yorum",
+   "alinti": "Buraya düzenli gelenler tiramisu yemeden kalkmadıklarını",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Düzenli gelenler benzerini başka yerde bulamadığını söylüyor."
+  },
+  {
+   "mekan_id": "t15",
+   "yemek": "kelle paça",
+   "dayanak": "yorum",
+   "alinti": "kelle paça için geldiğini belirtiyor ve bu çorbayı şehrin en iyisi sayıyor",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Yorum yazanların çoğu şehrin en iyisi sayıyor."
+  },
+  {
+   "mekan_id": "t19",
+   "yemek": "Hünkârbeğendi",
+   "dayanak": "yorum",
+   "alinti": "Hünkârbeğendi ise beğeniliyor, patlıcanının is kokusu ve etinin yumuşaklığı övülüyor.",
+   "sikayet": "kuzu tandırın kuru ve soğuk geldiğinden yakınılıyor",
+   "fiyat": "510 TL",
+   "neden": "Patlıcanının is kokusu ve etinin yumuşaklığı övülüyor."
+  },
+  {
+   "mekan_id": "t23",
+   "yemek": "Muhlama",
+   "dayanak": "yorum",
+   "alinti": "Muhlama konusunda ise yorumlar ağız birliği etmişçesine olumlu",
+   "sikayet": "Garsonların yavaşlığı zaman zaman can sıkıyor.",
+   "fiyat": "260 TL",
+   "neden": "Yorumların hepsi olumlu, peyniri özellikle övülüyor."
+  },
+  {
+   "mekan_id": "t27",
+   "yemek": "Çikolatalı Avokado Kek",
+   "dayanak": "yorum",
+   "alinti": "Çikolatalı avokado kek ise ziyaretçilere göre muhteşem.",
+   "sikayet": "yiyenler falafelin kuru olduğundan ve boğazda kaldığından yakınıyor",
+   "fiyat": "175 TL",
+   "neden": "Ziyaretçiler muhteşem buluyor."
+  },
+  {
+   "mekan_id": "t31",
+   "yemek": "ekler",
+   "dayanak": "one_cikan",
+   "alinti": "Vitrinin öne çıkan ürünleri ekler ve profiterol.",
+   "sikayet": null,
+   "fiyat": null,
+   "neden": "Vitrinin öne çıkan ürünlerinden biri."
+  },
+  {
+   "mekan_id": "t35",
+   "yemek": null,
+   "dayanak": "one_cikan",
+   "alinti": null,
+   "sikayet": "Bazı misafirler masaların birbirine yakınlığından ve gürültüden şikâyetçi.",
+   "fiyat": null,
+   "neden": null
+  },
+  {
+   "mekan_id": "t39",
+   "yemek": "San Sebastian cheesecake",
+   "dayanak": "yorum",
+   "alinti": "San Sebastian cheesecake ise akışkan kıvamıyla çok beğeniliyor.",
+   "sikayet": "gelenler waffle hamurunun lastik gibi olduğundan yakınıyor",
+   "fiyat": null,
+   "neden": "Akışkan kıvamı çok beğeniliyor."
+  },
+  {
+   "mekan_id": "t04",
+   "yemek": "menemen",
+   "dayanak": "yorum",
+   "alinti": "Gelenler menemene bayılıyor",
+   "sikayet": "Otopark sınırlı.",
+   "fiyat": null,
+   "neden": "Gelenler tavanın dibini ekmekle sıyırdığını anlatıyor."
+  },
+  {
+   "mekan_id": "t08",
+   "yemek": "mantarlı lazanya",
+   "dayanak": "yorum",
+   "alinti": "Et yiyen misafirler bile mantarlı lazanyanın lezzetine şaşırdıklarını",
+   "sikayet": "Müzik kimi zaman yüksek bulunuyor.",
+   "fiyat": null,
+   "neden": "Et yiyenler bile lezzetine şaşırıp tarifini istiyor."
+  },
+  {
+   "mekan_id": "t12",
+   "yemek": "Su Böreği",
+   "dayanak": "yorum",
+   "alinti": "Müşteri yorumlarında ise öne geçen lezzet su böreği",
+   "sikayet": null,
+   "fiyat": "170 TL",
+   "neden": "Katlarının inceliği ve bol peyniri övülüyor."
+  },
+  {
+   "mekan_id": "t16",
+   "yemek": "Patlıcan Kebap",
+   "dayanak": "yorum",
+   "alinti": "gelenleri asıl etkileyen patlıcan kebabı",
+   "sikayet": null,
+   "fiyat": "560 TL",
+   "neden": "Etiyle közlenmiş patlıcanın uyumu övülüyor."
+  },
+  {
+   "mekan_id": "t20",
+   "yemek": "katmer",
+   "dayanak": "yorum",
+   "alinti": "Buna karşılık katmer, ziyaretçilerin tekrar tekrar gelmesini sağlıyor.",
+   "sikayet": "Künefenin övüldüğü kadar iyi olmadığı, şerbetinin fazla ağır kaçtığı sıkça yazılmış.",
+   "fiyat": null,
+   "neden": "Ziyaretçiler bunun için tekrar tekrar geliyor."
+  },
+  {
+   "mekan_id": "t24",
+   "yemek": "Sarımsaklı ekmek",
+   "dayanak": "yorum",
+   "alinti": "Sarımsaklı ekmek ise beklenmedik biçimde mekânın yıldızı olarak anlatılıyor",
+   "sikayet": "Karışık pizzanın hamurunun çiğ kaldığı, malzemesinin az olduğu yönünde birçok şikâyet var.",
+   "fiyat": null,
+   "neden": "Mekânın yıldızı olarak anlatılıyor."
+  },
+  {
+   "mekan_id": "t28",
+   "yemek": "Ali Nazik",
+   "dayanak": "one_cikan",
+   "alinti": "Öne çıkan lezzetler arasında ali nazik ve yuvalama yer alıyor.",
+   "sikayet": null,
+   "fiyat": "530 TL",
+   "neden": "Mekânın öne çıkan lezzetlerinden biri."
+  },
+  {
+   "mekan_id": "t32",
+   "yemek": "hamsili pilav",
+   "dayanak": "one_cikan",
+   "alinti": "Öne çıkan yemekler olarak hamsili pilav ve karalahana çorbası gösteriliyor.",
+   "sikayet": "üst katın sıcak olduğu",
+   "fiyat": null,
+   "neden": "Mekânın öne çıkan yemeklerinden biri."
+  },
+  {
+   "mekan_id": "t36",
+   "yemek": null,
+   "dayanak": "one_cikan",
+   "alinti": null,
+   "sikayet": null,
+   "fiyat": null,
+   "neden": null
+  },
+  {
+   "mekan_id": "t40",
+   "yemek": "Kumru",
+   "dayanak": "yorum",
+   "alinti": "Müşteriler kumruyu övüyor, ekmeğinin tazeliğine dikkat çekiyor.",
+   "sikayet": null,
+   "fiyat": "210 TL",
+   "neden": "Müşteriler ekmeğinin tazeliğini övüyor."
+  }
+ ]
+}

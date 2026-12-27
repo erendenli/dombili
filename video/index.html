@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="assets/gsap.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #dfe3f0; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #dfe3f0; color: #3d4860; font-family: "Segoe UI", sans-serif; }
+.scene { position: absolute; inset: 0; }
+.words { display: flex; flex-direction: column; justify-content: center; padding: 0 180px; }
+h1, h2, .nums b, .cap { font-family: Bahnschrift, "Segoe UI", sans-serif; }
+.words h2 { font-size: 72px; font-weight: 600; }
+.words p { font-size: 42px; line-height: 1.4; margin-top: 44px; }
+.red { background: #ab4b62; color: #fff; flex-direction: row; align-items: center; justify-content: center; gap: 90px; padding: 0 130px; }
+.red h1 { font-size: 124px; line-height: 1.08; font-weight: 700; }
+.red .yazi { width: 880px; } .red p { font-size: 46px; margin-top: 34px; }
+.logo { width: 680px; height: 680px; flex: none; overflow: visible; }
+.frame { position: absolute; left: 200px; top: 44px; width: 1520px; height: 855px; border-radius: 14px; overflow: hidden; background: #f6f5fa; box-shadow: 0 18px 50px rgba(61, 72, 96, .22); }
+.cam { position: absolute; left: 0; top: 0; width: 1520px; height: 855px; transform-origin: 0 0; }
+.cam img { position: absolute; left: 0; top: 0; width: 1520px; height: 855px; display: block; }
+.tik { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; border: 5px solid #ab4b62; background: rgba(171, 75, 98, .28); }
+.cap { position: absolute; left: 0; right: 0; bottom: 58px; text-align: center; font-size: 54px; font-weight: 600; line-height: 1.3; }
+.nums { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; margin-top: 64px; max-width: 1500px; }
+.nums b { display: block; font-size: 200px; line-height: 1; color: #3c755f; } .nums span { font-size: 42px; display: block; margin-top: 22px; }
+.nums .old b { color: #ab4b62; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="61.91" data-width="1920" data-height="1080">
+  <audio id="music" src="assets/ses.wav" data-start="0" data-duration="61.91" data-track-index="9" data-volume="1"></audio>
+  <section id="s1" class="clip scene words red" data-start="0" data-duration="7.27" data-track-index="0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" class="logo" id="logo1">
+<defs><path id="yay1" d="M23.3 136A97 97 0 0 1 216.7 136"/><clipPath id="daire1"><circle cx="120" cy="128" r="84"/></clipPath></defs>
+<g stroke="#1e1a1f" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="128" r="84" fill="#d8475c" stroke-width="4.5"/>
+<g clip-path="url(#daire1)" fill="#e2606f" stroke="none"><path d="M120 128L100 30h40zM120 128L190 40l28 32zM120 128L50 40 22 72zM120 128l100-14v36zM120 128L20 114v36z"/></g>
+<circle cx="120" cy="128" r="84" fill="none" stroke-width="4.5"/>
+<ellipse cx="114" cy="227" rx="66" ry="7" fill="#1e1a1f" opacity=".22" stroke="none"/>
+<g class="adam">
+<g transform="translate(9 22)">
+<path d="M74 132C54 134 38 130 38 114l14-3c2 7 14 6 28 1z" fill="#f2b98f"/>
+<path d="M44 114V84" stroke-width="8"/><path d="M44 114V84" stroke="#dfe4ea" stroke-width="3.5"/>
+<path d="M36 64v14q0 9 8 9t8-9V64M44 64v20" fill="none" stroke-width="7"/><path d="M36 64v14q0 9 8 9t8-9V64M44 64v20" fill="none" stroke="#dfe4ea" stroke-width="2.8"/>
+<path d="M37 110q-5 5-1 12 4 6 12 5 9-2 8-10-1-8-8-9-7-1-11 2z" fill="#f2b98f"/><path d="M37 114l9-1M36 119l10-1M39 124l8-2" stroke-width="2.2"/>
+</g>
+<path d="M80 190l-4 28h30l6-22 8 22h30l-6-30z" fill="#3b4a6b"/>
+<path d="M78 214c-14 0-22 5-21 13h46c2-4 2-8 1-13zM148 214c14 0 22 5 21 13h-46c-2-4-2-8-1-13z" fill="#f0b429"/>
+<path d="M58 224h46M122 224h46" stroke="#fff" stroke-width="3"/><path d="M57 227h47M122 227h47"/>
+<path d="M112 117c-34 0-54 22-54 48 0 24 22 38 54 38s54-14 54-38c0-26-20-48-54-48z" fill="#f2b98f"/>
+<path d="M63 184c12 14 30 19 49 19s37-5 49-19c-14 8-31 11-49 11s-35-3-49-11z" fill="#3b4a6b"/>
+<path d="M112 113c-34 0-56 18-58 50 14 11 36 15 58 15s44-4 58-15c-2-32-24-50-58-50z" fill="#2f9c95"/>
+<path d="M150 124c10 9 14 22 14 38l6 1c-1-18-8-31-20-39z" fill="#227771" stroke="none"/>
+<path d="M54 163c14 11 36 15 58 15s44-4 58-15" fill="none"/>
+<path d="M108 187q4 5 8 0" fill="none" stroke-width="2.6"/>
+<path d="M82 116q30 16 60 0l-8 24q-6 22-22 28-16-6-22-28z" fill="#fff"/>
+<g stroke="none" fill="#e2606f"><path d="M92 126h11v11H92zM114 126h11v11h-11zM103 137h11v11h-11zM125 137h8l-3 11h-5zM94 148h9v10q-6-4-9-10zM114 148h11v9l-11 8z"/></g>
+<path d="M82 116q30 16 60 0l-8 24q-6 22-22 28-16-6-22-28z" fill="none"/>
+<path d="M76 88c-8-3-12 2-11 9s7 10 13 7zM148 88c8-3 12 2 11 9s-7 10-13 7z" fill="#f2b98f"/>
+<path d="M112 50c-22 0-34 14-35 34-1 8-4 12-4 20 0 15 16 23 39 23s39-8 39-23c0-8-3-12-4-20-1-20-13-34-35-34z" fill="#f2b98f"/>
+<path d="M142 74c4 12 9 20 9 30 0 15-16 23-39 23 18-3 32-10 33-24 0-10-2-18-3-29z" fill="#dd9c70" stroke="none"/>
+<path d="M112 50c-22 0-34 14-35 34-1 8-4 12-4 20 0 15 16 23 39 23s39-8 39-23c0-8-3-12-4-20-1-20-13-34-35-34z" fill="none"/>
+<path d="M77 88c-4-10-3-20 3-27 3 3 4 7 3 12-1 6-3 10-6 15zM147 88c4-10 3-20-3-27-3 3-4 7-3 12 1 6 3 10 6 15z" fill="#4b342b"/>
+<path d="M92 104c4 17 36 17 40 0z" fill="#7d1f31"/><path d="M103 114c4-5 16-5 19 0q-1 12-9 12-9 0-10-12z" fill="#ef7f8b" stroke-width="2.4"/>
+<ellipse cx="100" cy="80" rx="8.5" ry="10" fill="#fff"/><ellipse cx="124" cy="80" rx="8.5" ry="10" fill="#fff"/>
+<circle cx="103" cy="81" r="3.6" fill="#1e1a1f" stroke="none"/><circle cx="127" cy="81" r="3.6" fill="#1e1a1f" stroke="none"/><circle cx="104.2" cy="79.5" r="1.2" fill="#fff" stroke="none"/><circle cx="128.2" cy="79.5" r="1.2" fill="#fff" stroke="none"/>
+<path d="M89 66q9-7 18-1M118 63q9-6 17 3" fill="none" stroke="#4b342b" stroke-width="5"/>
+<path d="M112 101c-7-5-16-5-22 1-4 4-9 4-13 0 1 12 14 16 24 12 5-2 9-5 11-8 2 3 6 6 11 8 10 4 23 0 24-12-4 4-9 4-13 0-6-6-15-6-22-1z" fill="#4b342b"/>
+<ellipse cx="112" cy="94" rx="10.5" ry="8.5" fill="#ec9a78"/><path d="M107 91q2-3 5-3" fill="none" stroke="#fff" stroke-width="2.4"/>
+</g>
+<g class="kol">
+<path d="M150 124c8-16 14-26 25-37l12 10c-8 9-13 24-19 46z" fill="#f2b98f"/>
+<path d="M146 120l12-5 15 16-7 18z" fill="#2f9c95"/>
+<g class="zil">
+<path d="M184 90v18" stroke-width="9"/><path d="M184 90v18" stroke="#a5673a" stroke-width="4"/>
+<circle class="dil" cx="184" cy="145" r="6" fill="#d9912a"/>
+<path d="M184 104c-11 0-13 9-14 18-1 8-3 12-8 17h44c-5-5-7-9-8-17-1-9-3-18-14-18z" fill="#f7c33c"/>
+<path d="M194 109c3 4 3 9 4 14 1 7 3 11 6 14h-9c-2-9-1-19-1-28z" fill="#d9912a" stroke="none"/>
+<path d="M176 113q-2 6-2.5 12" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M162 139h44" stroke-width="8.5"/><path d="M162 139h44" stroke="#f7c33c" stroke-width="3.2"/>
+</g>
+<path d="M174 88q0-9 10-10 11 0 12 9 0 10-10 11-11 0-12-10z" fill="#f2b98f"/><path d="M185 83l9 1M185 88l10 1M184 93l8 1" stroke-width="2.2"/>
+</g>
+<path class="ses" d="M157 126q-3 6-1 12M212 122q4 6 3 13" fill="none" stroke="#fff" stroke-width="3.6"/>
+</g>
+<text font-family="'Arial Black', Impact, 'Segoe UI Black', sans-serif" font-weight="900" font-size="38" fill="#fff" stroke="#1e1a1f" stroke-width="8" stroke-linejoin="round" paint-order="stroke" text-anchor="middle"><textPath href="#yay1" startOffset="50%" textLength="214" lengthAdjust="spacingAndGlyphs">DOMBİLİ</textPath></text>
+</svg><div class="yazi"><h1 id="t1">Burada ne yesem?</h1><p id="p1">Yanıt, mekân mekân okunacak yorumların içinde.</p></div></section>
+  <section id="s2" class="clip scene " data-start="6.67" data-duration="8.6" data-track-index="1"><div class="frame"><div class="cam" id="cam2"><img id="r2-turkiye" src="assets/turkiye.png" alt=""><img id="r2-turkiye2" src="assets/turkiye2.png" alt=""><img id="r2-istanbul" src="assets/istanbul.png" alt=""><img id="r2-panel1" src="assets/panel1.png" alt=""><i class="tik" id="tik1" style="left:362px;top:369px"></i><i class="tik" id="tik2" style="left:911px;top:676px"></i></div></div><p class="cap" id="c2">Haritadan ilinizi, sonra ilçenizi seçin.</p></section>
+  <section id="s3" class="clip scene " data-start="14.67" data-duration="8.6" data-track-index="0"><div class="frame"><div class="cam" id="cam3"><img id="r3-panel1" src="assets/panel1.png" alt=""><img id="r3-panel2" src="assets/panel2.png" alt=""><img id="r3-panel3" src="assets/panel3.png" alt=""></div></div><p class="cap" id="c3">İlçenin en iyilerini yemek türüne göre sıralar.</p></section>
+  <section id="s4" class="clip scene " data-start="22.67" data-duration="7.2" data-track-index="1"><div class="frame"><div class="cam" id="cam4"><img id="r4-liste" src="assets/liste.png" alt=""><img id="r4-fiyat" src="assets/fiyat.png" alt=""><i class="tik" id="tik3" style="left:177px;top:536px"></i></div></div><p class="cap" id="c4">Yorumlarda övülen yemeği söyler, menüden fiyatını bulur.</p></section>
+  <section id="s5" class="clip scene " data-start="29.27" data-duration="9" data-track-index="0"><div class="frame"><div class="cam" id="cam5"><img id="r5-yaz1" src="assets/yaz1.png" alt=""><img id="r5-yaz2" src="assets/yaz2.png" alt=""><img id="r5-yaz3" src="assets/yaz3.png" alt=""><img id="r5-yanit" src="assets/yanit.png" alt=""><i class="tik" id="tik4" style="left:1382px;top:265px"></i></div></div><p class="cap" id="c5">Sorun, kaynağıyla yanıtlasın.</p></section>
+  <section id="s6" class="clip scene " data-start="37.67" data-duration="7.2" data-track-index="1"><div class="frame"><div class="cam" id="cam6"><img id="r6-gittim" src="assets/gittim.png" alt=""><img id="r6-hatirla" src="assets/hatirla.png" alt=""><i class="tik" id="tik5" style="left:309px;top:692px"></i></div></div><p class="cap" id="c6">Beğenmediğiniz yemeği hatırlar.</p></section>
+  <section id="s7" class="clip scene words" data-start="44.27" data-duration="10.17" data-track-index="0"><h2 id="t7">En beğenilen yemeği doğru bulma</h2><div class="nums"><div class="old" id="n1"><b>%27,8</b><span>Adı en çok geçen yemeği seçmek</span></div><div id="n2"><b>%100</b><span>Dombili</span></div></div><p id="p7">36 uydurma mekânlık test setinde ölçüldü.</p></section>
+  <section id="s8" class="clip scene words red" data-start="53.84" data-duration="8.07" data-track-index="1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" class="logo" id="logo2">
+<defs><path id="yay2" d="M23.3 136A97 97 0 0 1 216.7 136"/><clipPath id="daire2"><circle cx="120" cy="128" r="84"/></clipPath></defs>
+<g stroke="#1e1a1f" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="128" r="84" fill="#d8475c" stroke-width="4.5"/>
+<g clip-path="url(#daire2)" fill="#e2606f" stroke="none"><path d="M120 128L100 30h40zM120 128L190 40l28 32zM120 128L50 40 22 72zM120 128l100-14v36zM120 128L20 114v36z"/></g>
+<circle cx="120" cy="128" r="84" fill="none" stroke-width="4.5"/>
+<ellipse cx="114" cy="227" rx="66" ry="7" fill="#1e1a1f" opacity=".22" stroke="none"/>
+<g class="adam">
+<g transform="translate(9 22)">
+<path d="M74 132C54 134 38 130 38 114l14-3c2 7 14 6 28 1z" fill="#f2b98f"/>
+<path d="M44 114V84" stroke-width="8"/><path d="M44 114V84" stroke="#dfe4ea" stroke-width="3.5"/>
+<path d="M36 64v14q0 9 8 9t8-9V64M44 64v20" fill="none" stroke-width="7"/><path d="M36 64v14q0 9 8 9t8-9V64M44 64v20" fill="none" stroke="#dfe4ea" stroke-width="2.8"/>
+<path d="M37 110q-5 5-1 12 4 6 12 5 9-2 8-10-1-8-8-9-7-1-11 2z" fill="#f2b98f"/><path d="M37 114l9-1M36 119l10-1M39 124l8-2" stroke-width="2.2"/>
+</g>
+<path d="M80 190l-4 28h30l6-22 8 22h30l-6-30z" fill="#3b4a6b"/>
+<path d="M78 214c-14 0-22 5-21 13h46c2-4 2-8 1-13zM148 214c14 0 22 5 21 13h-46c-2-4-2-8-1-13z" fill="#f0b429"/>
+<path d="M58 224h46M122 224h46" stroke="#fff" stroke-width="3"/><path d="M57 227h47M122 227h47"/>
+<path d="M112 117c-34 0-54 22-54 48 0 24 22 38 54 38s54-14 54-38c0-26-20-48-54-48z" fill="#f2b98f"/>
+<path d="M63 184c12 14 30 19 49 19s37-5 49-19c-14 8-31 11-49 11s-35-3-49-11z" fill="#3b4a6b"/>
+<path d="M112 113c-34 0-56 18-58 50 14 11 36 15 58 15s44-4 58-15c-2-32-24-50-58-50z" fill="#2f9c95"/>
+<path d="M150 124c10 9 14 22 14 38l6 1c-1-18-8-31-20-39z" fill="#227771" stroke="none"/>
+<path d="M54 163c14 11 36 15 58 15s44-4 58-15" fill="none"/>
+<path d="M108 187q4 5 8 0" fill="none" stroke-width="2.6"/>
+<path d="M82 116q30 16 60 0l-8 24q-6 22-22 28-16-6-22-28z" fill="#fff"/>
+<g stroke="none" fill="#e2606f"><path d="M92 126h11v11H92zM114 126h11v11h-11zM103 137h11v11h-11zM125 137h8l-3 11h-5zM94 148h9v10q-6-4-9-10zM114 148h11v9l-11 8z"/></g>
+<path d="M82 116q30 16 60 0l-8 24q-6 22-22 28-16-6-22-28z" fill="none"/>
+<path d="M76 88c-8-3-12 2-11 9s7 10 13 7zM148 88c8-3 12 2 11 9s-7 10-13 7z" fill="#f2b98f"/>
+<path d="M112 50c-22 0-34 14-35 34-1 8-4 12-4 20 0 15 16 23 39 23s39-8 39-23c0-8-3-12-4-20-1-20-13-34-35-34z" fill="#f2b98f"/>
+<path d="M142 74c4 12 9 20 9 30 0 15-16 23-39 23 18-3 32-10 33-24 0-10-2-18-3-29z" fill="#dd9c70" stroke="none"/>
+<path d="M112 50c-22 0-34 14-35 34-1 8-4 12-4 20 0 15 16 23 39 23s39-8 39-23c0-8-3-12-4-20-1-20-13-34-35-34z" fill="none"/>
+<path d="M77 88c-4-10-3-20 3-27 3 3 4 7 3 12-1 6-3 10-6 15zM147 88c4-10 3-20-3-27-3 3-4 7-3 12 1 6 3 10 6 15z" fill="#4b342b"/>
+<path d="M92 104c4 17 36 17 40 0z" fill="#7d1f31"/><path d="M103 114c4-5 16-5 19 0q-1 12-9 12-9 0-10-12z" fill="#ef7f8b" stroke-width="2.4"/>
+<ellipse cx="100" cy="80" rx="8.5" ry="10" fill="#fff"/><ellipse cx="124" cy="80" rx="8.5" ry="10" fill="#fff"/>
+<circle cx="103" cy="81" r="3.6" fill="#1e1a1f" stroke="none"/><circle cx="127" cy="81" r="3.6" fill="#1e1a1f" stroke="none"/><circle cx="104.2" cy="79.5" r="1.2" fill="#fff" stroke="none"/><circle cx="128.2" cy="79.5" r="1.2" fill="#fff" stroke="none"/>
+<path d="M89 66q9-7 18-1M118 63q9-6 17 3" fill="none" stroke="#4b342b" stroke-width="5"/>
+<path d="M112 101c-7-5-16-5-22 1-4 4-9 4-13 0 1 12 14 16 24 12 5-2 9-5 11-8 2 3 6 6 11 8 10 4 23 0 24-12-4 4-9 4-13 0-6-6-15-6-22-1z" fill="#4b342b"/>
+<ellipse cx="112" cy="94" rx="10.5" ry="8.5" fill="#ec9a78"/><path d="M107 91q2-3 5-3" fill="none" stroke="#fff" stroke-width="2.4"/>
+</g>
+<g class="kol">
+<path d="M150 124c8-16 14-26 25-37l12 10c-8 9-13 24-19 46z" fill="#f2b98f"/>
+<path d="M146 120l12-5 15 16-7 18z" fill="#2f9c95"/>
+<g class="zil">
+<path d="M184 90v18" stroke-width="9"/><path d="M184 90v18" stroke="#a5673a" stroke-width="4"/>
+<circle class="dil" cx="184" cy="145" r="6" fill="#d9912a"/>
+<path d="M184 104c-11 0-13 9-14 18-1 8-3 12-8 17h44c-5-5-7-9-8-17-1-9-3-18-14-18z" fill="#f7c33c"/>
+<path d="M194 109c3 4 3 9 4 14 1 7 3 11 6 14h-9c-2-9-1-19-1-28z" fill="#d9912a" stroke="none"/>
+<path d="M176 113q-2 6-2.5 12" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M162 139h44" stroke-width="8.5"/><path d="M162 139h44" stroke="#f7c33c" stroke-width="3.2"/>
+</g>
+<path d="M174 88q0-9 10-10 11 0 12 9 0 10-10 11-11 0-12-10z" fill="#f2b98f"/><path d="M185 83l9 1M185 88l10 1M184 93l8 1" stroke-width="2.2"/>
+</g>
+<path class="ses" d="M157 126q-3 6-1 12M212 122q4 6 3 13" fill="none" stroke="#fff" stroke-width="3.6"/>
+</g>
+<text font-family="'Arial Black', Impact, 'Segoe UI Black', sans-serif" font-weight="900" font-size="38" fill="#fff" stroke="#1e1a1f" stroke-width="8" stroke-linejoin="round" paint-order="stroke" text-anchor="middle"><textPath href="#yay2" startOffset="50%" textLength="214" lengthAdjust="spacingAndGlyphs">DOMBİLİ</textPath></text>
+</svg><div class="yazi"><h1 id="t8">Dombili</h1><p id="p8">Videodaki bütün mekânlar, yorumlar ve fiyatlar uydurmadır; yanıtlar önceden kaydedildi.</p></div></section>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const enter = (sel, at, d = 0.6) => tl.fromTo(sel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: d, ease: 'power3.out' }, at);
+const cut = (id, at) => tl.fromTo(id, { yPercent: 0, opacity: 1 }, { yPercent: -10, opacity: 0, duration: 0.6, ease: 'power2.inOut', immediateRender: false }, at);
+const slide = (id, at) => tl.fromTo(id, { yPercent: 14, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.6, ease: 'power2.out' }, at);
+const swap = (id, at, d = 0.4) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d }, at);
+// Uygulama ekranındaki (x, y) noktasını kareye ortalayıp yaklaşır.
+const yer = (k, x, y) => ({ scale: k, x: Math.min(0, Math.max(1520 * (1 - k), 760 - x * 1.1875 * k)), y: Math.min(0, Math.max(855 * (1 - k), 427.5 - y * 1.1875 * k)) });
+const cam = (id, at, once, sonra, d = 1.2) => tl.fromTo(id, yer(...once), { ...yer(...sonra), duration: d, ease: 'power2.inOut', immediateRender: false }, at);
+const tikla = (id, at) => { tl.fromTo(id, { opacity: 0, scale: 2.2 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'power2.out' }, at); tl.to(id, { scale: 0.7, duration: 0.12, yoyo: true, repeat: 1 }, at + 0.5); tl.to(id, { opacity: 0, duration: 0.2 }, at + 0.85); };
+const zilCal = (id, at) => {
+  const don = (sel, org, aci) => aci.forEach((a, i) => tl.fromTo(`${id} ${sel}`, { rotation: i ? aci[i - 1] : 0, svgOrigin: org }, { rotation: a, svgOrigin: org, duration: 0.25, ease: 'sine.inOut', immediateRender: false }, at + i * 0.25));
+  don('.kol', '158 134', [-4, 4, -4, 4, -4, 4, -2, 0]); don('.zil', '184 88', [18, -18, 18, -18, 18, -18, 8, 0]); don('.dil', '184 112', [-14, 14, -14, 14, -14, 14, -6, 0]);
+  tl.fromTo(`${id} .ses`, { opacity: 0 }, { opacity: 1, duration: 0.15 }, at + 0.1); tl.to(`${id} .ses`, { opacity: 0, duration: 0.3 }, at + 1.7);
+};
+zilCal('#logo1', 0.40);enter('#t1', 0.2); enter('#p1', 1);
+cut('#s1', 6.67);
+slide('#s2', 6.67);
+enter('#c2', 7.17);
+tikla('#tik1', 7.97);
+swap('#r2-turkiye2', 8.42, 0.15);
+swap('#r2-istanbul', 9.27, 0.5);
+cam('#cam2', 9.97, [1,640,360], [1.35,767,520], 1.2);
+tikla('#tik2', 11.47);
+cam('#cam2', 12.47, [1.35,767,520], [1,640,360], 1.2);
+swap('#r2-panel1', 12.67, 0.5);
+cut('#s2', 14.67);
+slide('#s3', 14.67);
+enter('#c3', 15.17);
+cam('#cam3', 15.57, [1,640,360], [1.85,1056,471], 1.4);
+swap('#r3-panel2', 17.67, 0.5);
+swap('#r3-panel3', 20.27, 0.5);
+cut('#s3', 22.67);
+slide('#s4', 22.67);
+enter('#c4', 23.17);
+cam('#cam4', 23.47, [1,640,360], [1.75,256,330], 1.2);
+tikla('#tik3', 25.07);
+swap('#r4-fiyat', 25.67, 0.4);
+cut('#s4', 29.27);
+slide('#s5', 29.27);
+enter('#c5', 29.77);
+cam('#cam5', 29.87, [1,640,360], [1.3,500,190], 1.2);
+swap('#r5-yaz2', 30.57, 0.1);
+swap('#r5-yaz3', 31.27, 0.1);
+cam('#cam5', 31.67, [1.3,500,190], [1,640,360], 0.5);
+tikla('#tik4', 32.17);
+swap('#r5-yanit', 32.87, 0.4);
+cam('#cam5', 32.87, [1,640,360], [1.45,440,250], 1.4);
+cut('#s5', 37.67);
+slide('#s6', 37.67);
+enter('#c6', 38.17);
+cam('#cam6', 38.37, [1,640,360], [1.6,260,583], 1);
+tikla('#tik5', 39.67);
+swap('#r6-hatirla', 40.77, 0.4);
+cam('#cam6', 40.67, [1.6,260,583], [1.75,256,250], 0.9);
+cut('#s6', 44.27);
+slide('#s7', 44.27);
+enter('#t7', 44.47); enter('#n2', 45.87); enter('#p7', 46.47); enter('#n1', 49.27);
+cut('#s7', 53.84);
+slide('#s8', 53.84);
+zilCal('#logo2', 54.24);enter('#t8', 54.04); enter('#p8', 54.84);
+window.__timelines.main = tl;
+</script>
+</body>
+</html>

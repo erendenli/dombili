@@ -1,0 +1,229 @@
+{
+  "aciklama": "Örnek veri için Claude'un önceden verdiği yanıtlar. Anahtar yokken gösterilir.",
+  "yemekler": [
+    {
+      "mekan_id": "ornek-14",
+      "yemek": "Havuç Dilimi Baklava",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler havuç dilimi baklavanın bir daha gelme sebepleri olduğunu söylemektedir",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-1",
+      "yemek": "Patlıcan Kebabı",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler özellikle patlıcan kebabının lezzetinden övgüyle bahsetmektedir",
+      "sikayet": "Bazı ziyaretçiler ciğer dürümün kuru olduğunu belirtmektedir",
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-4",
+      "yemek": "İskender",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler iskenderin sosunu ve tereyağını çok beğendiklerini belirtmektedir",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-15",
+      "yemek": "Pişi",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler pişinin sıcak gelmesini ve ev reçellerini övmektedir",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-16",
+      "yemek": "Beyti Sarma",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler beyti sarmanın yoğurduna ve sosuna övgü yağdırmaktadır",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-3",
+      "yemek": "Levrek Izgara",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler levrek ızgaranın tazeliğini övmekte",
+      "sikayet": "fener kavurmayı ise tuzlu bulmaktadır",
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-13",
+      "yemek": "Margherita",
+      "dayanak": "one_cikan",
+      "alinti": "Öne çıkan lezzetleri arasında Margherita ve Dört Peynirli Pizza yer almaktadır",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-11",
+      "yemek": "Etli Yaprak Sarma",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler etli yaprak sarmayı çok beğenmektedir",
+      "sikayet": "Kuru fasulye her gün çıkar, ancak bazı ziyaretçiler fazla salçalı bulmaktadır",
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-12",
+      "yemek": "Karamelize Soğanlı Burger",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler karamelize soğanlı burgeri övmektedir",
+      "sikayet": "Trüflü patates kızartmasını ise yağlı bulanlar vardır",
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-6",
+      "yemek": "Lahmacun",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler lahmacunun çıtır hamurunu övmektedir",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-2",
+      "yemek": "Kuzu Şiş",
+      "dayanak": "one_cikan",
+      "alinti": "Öne çıkan lezzetleri arasında Kuzu Şiş, Adana Kebap ve İçli Köfte yer almaktadır",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-10",
+      "yemek": "Karides Güveç",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler karides güvecin defalarca sipariş edildiğini yazmaktadır",
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-7",
+      "yemek": "Menemen",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler menemeni ve kaymağı çok sevmektedir",
+      "sikayet": "Hafta sonu bekleme süresi bir saati bulabilir",
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-5",
+      "yemek": null,
+      "dayanak": "one_cikan",
+      "alinti": null,
+      "sikayet": null,
+      "fiyat": null,
+      "neden": null
+    },
+    {
+      "mekan_id": "ornek-9",
+      "yemek": "Piyaz",
+      "dayanak": "yorum",
+      "alinti": "Ziyaretçiler piyazı köfteden daha çok övmektedir",
+      "sikayet": "Bazı ziyaretçiler köftenin yağlı olduğunu söylemektedir",
+      "fiyat": null,
+      "neden": null
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "Yakında iyi lahmacun nerede, fiyatı ne?",
+      "metin": "Uydurma Taş Fırın’a git: ziyaretçiler lahmacunun çıtır hamurunu övüyor, menüde 110 TL ve 1 km uzakta. Daha yakını istersen Uydurma Çınaraltı Kebap 0,8 km uzakta, orada lahmacun 120 TL. Çınaraltı’nda lahmacun menüde var ama ona özel bir övgü görmedim.",
+      "oneriler": [
+        {
+          "mekan_id": "ornek-6",
+          "yemek": "Lahmacun",
+          "dayanak": "yorum",
+          "alinti": "Ziyaretçiler lahmacunun çıtır hamurunu övmektedir",
+          "sikayet": null,
+          "fiyat": "110 TL",
+          "neden": "Lahmacunu ziyaretçilerce övülüyor ve 1 km uzakta."
+        },
+        {
+          "mekan_id": "ornek-1",
+          "yemek": "Lahmacun",
+          "dayanak": "one_cikan",
+          "alinti": "Menüde Adana Dürüm, Lahmacun ve Künefe de yer almaktadır",
+          "sikayet": "Bazı ziyaretçiler ciğer dürümün kuru olduğunu belirtmektedir",
+          "fiyat": "120 TL",
+          "neden": "Sana daha yakın, 0,8 km uzakta."
+        }
+      ]
+    },
+    {
+      "soru": "Akşam balık yemek istiyorum, ne önerirsin?",
+      "metin": "İlk önerim Uydurma Mavi Dalga Balık’ta levrek ızgara: ziyaretçiler tazeliğini övüyor, menüde 740 TL. Daha uygun fiyatlısı Uydurma Liman Balık Evi’nde hamsi tava, 420 TL. Akşam açık olup olmadıklarını göremedim, gitmeden sormanı öneririm.",
+      "oneriler": [
+        {
+          "mekan_id": "ornek-3",
+          "yemek": "Levrek Izgara",
+          "dayanak": "yorum",
+          "alinti": "Ziyaretçiler levrek ızgaranın tazeliğini övmekte",
+          "sikayet": "fener kavurmayı ise tuzlu bulmaktadır",
+          "fiyat": "740 TL",
+          "neden": "Tazeliği övülen bir balık, 1,5 km uzakta."
+        },
+        {
+          "mekan_id": "ornek-10",
+          "yemek": "Hamsi Tava",
+          "dayanak": "one_cikan",
+          "alinti": "Menüde Hamsi Tava ve Balık Çorbası da bulunur",
+          "sikayet": null,
+          "fiyat": "420 TL",
+          "neden": "Balık için daha uygun fiyatlı seçenek."
+        }
+      ]
+    },
+    {
+      "soru": "Bugün canım tatlı çekti, nereye gideyim?",
+      "metin": "Uydurma Fıstık Tatlıcısı’na git ve havuç dilimi baklava ye; ziyaretçiler bir daha gelme sebeplerinin bu olduğunu söylüyor. Menüde 240 TL ve 1,1 km uzakta. Künefe istersen o da sıkça sipariş ediliyor, 220 TL.",
+      "oneriler": [
+        {
+          "mekan_id": "ornek-14",
+          "yemek": "Havuç Dilimi Baklava",
+          "dayanak": "yorum",
+          "alinti": "Ziyaretçiler havuç dilimi baklavanın bir daha gelme sebepleri olduğunu söylemektedir",
+          "sikayet": null,
+          "fiyat": "240 TL",
+          "neden": "Tatlı isteğine uygun, 1,1 km uzakta."
+        }
+      ]
+    },
+    {
+      "soru": "Kişi başı 500 lirayı geçmeden nerede ne yesem?",
+      "metin": "Uydurma Anne Sofrası’nda etli yaprak sarma ye: ziyaretçiler çok beğeniyor, menüde 260 TL ve kişi başı tutar 200–450 TL. Diğer seçenek Uydurma Taş Fırın’da lahmacun: 110 TL, kişi başı 200–500 TL. İkisi de bütçeni aşmıyor.",
+      "oneriler": [
+        {
+          "mekan_id": "ornek-11",
+          "yemek": "Etli Yaprak Sarma",
+          "dayanak": "yorum",
+          "alinti": "Ziyaretçiler etli yaprak sarmayı çok beğenmektedir",
+          "sikayet": "Kuru fasulye her gün çıkar, ancak bazı ziyaretçiler fazla salçalı bulmaktadır",
+          "fiyat": "260 TL",
+          "neden": "Kişi başı 200–450 TL ile bütçene uyuyor."
+        },
+        {
+          "mekan_id": "ornek-6",
+          "yemek": "Lahmacun",
+          "dayanak": "yorum",
+          "alinti": "Ziyaretçiler lahmacunun çıtır hamurunu övmektedir",
+          "sikayet": null,
+          "fiyat": "110 TL",
+          "neden": "Kişi başı 200–500 TL ile bütçene uyuyor."
+        }
+      ]
+    }
+  ]
+}

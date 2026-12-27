@@ -1,0 +1,22 @@
+{
+  "ses": "F1",
+  "ornek": [
+    "Burada ne yesem? Yanıt, mekân mekân okunacak yorumların içinde.",
+    "Haritadan ilinizi, sonra ilçenizi seçin.",
+    "Dombili, ilçenin en iyilerini yemek türüne göre sıralar.",
+    "Yorumlarda övülen yemeği söyler. Fiyatını da menüden bulur.",
+    "Canınızın çektiğini sorun, kaynağıyla yanıtlasın.",
+    "Beğenmediğiniz yemeği işaretleyin. Bir dahaki sefere sizi uyarır.",
+    "Test setinde, en beğenilen yemeği her seferinde doğru buldu. Adı en çok geçen yemeği seçmek ise yüzde yirmi yedi virgül sekizde kaldı.",
+    "Dombili. Videodaki mekânlar, yorumlar ve fiyatlar uydurmadır."
+  ],
+  "gercek": [
+    "Burada ne yesem? Yanıt, mekân mekân okunacak yorumların içinde.",
+    "Haritadan ilinizi, sonra ilçenizi seçin.",
+    "Dombili, ilçenin en iyilerini yemek türüne göre sıralar.",
+    "İsterseniz, en çok yorum ve puan alanları öne alın.",
+    "Google özetinde geçen yemekleri kartta gösterir.",
+    "Cebinizdeki parayı yazın, bütçenize uyan yerleri bulsun.",
+    "Dombili. Bu videodaki veriler Google Haritalar'dan alındı."
+  ]
+}

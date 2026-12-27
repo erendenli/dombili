@@ -1,0 +1,422 @@
+{
+  "aciklama": "Bütün mekânlar, yorumlar ve fiyatlar uydurmadır.",
+  "merkez": {
+    "enlem": 39.0,
+    "boylam": 35.0
+  },
+  "mekanlar": [
+    {
+      "turler": [
+        "kebap",
+        "kebapçı",
+        "lahmacun"
+      ],
+      "ozet": "**Uydurma Çınaraltı Kebap** [#] (4.8★ (1240) · Örnek Mah. Uydurma Sk. No:1 · TRY_400-900) , samimi bir kebap salonudur. Ziyaretçiler özellikle patlıcan kebabının lezzetinden övgüyle bahsetmektedir. Menüde Adana Dürüm, Lahmacun ve Künefe de yer almaktadır. Bazı ziyaretçiler ciğer dürümün kuru olduğunu belirtmektedir.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-1/menu",
+            "metin": "Çınaraltı Menü\nPatlıcan Kebabı 620 TL\nAdana Dürüm 340 TL\nLahmacun 120 TL\nCiğer Dürüm 330 TL\nKünefe 210 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-1",
+        "location": {
+          "latitude": 39.006,
+          "longitude": 35.004
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-1",
+          "reviewsUrl": "https://example.com/ornek-1/yorumlar"
+        }
+      },
+      "kartlar": [
+        "pluxee",
+        "multinet"
+      ]
+    },
+    {
+      "turler": [
+        "kebap",
+        "kebapçı"
+      ],
+      "ozet": "**Uydurma Ocak Başı** [#] (4.4★ (310) · Örnek Mah. Uydurma Sk. No:1 · TRY_600-1200) , geniş bir ocakbaşı restoranıdır. Öne çıkan lezzetleri arasında Kuzu Şiş, Adana Kebap ve İçli Köfte yer almaktadır. Akşamları rezervasyon tavsiye edilir.",
+      "menu": null,
+      "yer": {
+        "id": "ornek-2",
+        "location": {
+          "latitude": 39.02,
+          "longitude": 34.99
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-2",
+          "reviewsUrl": "https://example.com/ornek-2/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "balık",
+        "balık restoranı"
+      ],
+      "ozet": "**Uydurma Mavi Dalga Balık** [#] (4.6★ (980) · Örnek Mah. Uydurma Sk. No:1 · TRY_900-1800) , deniz ürünleriyle bilinen sakin bir balık restoranıdır. Ziyaretçiler levrek ızgaranın tazeliğini övmekte, fener kavurmayı ise tuzlu bulmaktadır.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-3/menu",
+            "metin": "Levrek Izgara 740 TL\nFener Kavurma 820 TL\nKalamar Tava 560 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-3",
+        "location": {
+          "latitude": 38.988,
+          "longitude": 35.008
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-3",
+          "reviewsUrl": "https://example.com/ornek-3/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "döner",
+        "dönerci"
+      ],
+      "ozet": "**Uydurma Usta Döner** [#] (4.7★ (2150) · Örnek Mah. Uydurma Sk. No:1 · TRY_300-700) , öğle saatlerinde kalabalık olan bir dönercidir. Ziyaretçiler iskenderin sosunu ve tereyağını çok beğendiklerini belirtmektedir. Menüde Dürüm Döner ve Pilav Üstü Döner de bulunur.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-4/menu",
+            "metin": "İskender 590 TL\nDürüm Döner 380 TL\nPilav Üstü Döner 520 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-4",
+        "location": {
+          "latitude": 39.009,
+          "longitude": 34.985
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-4",
+          "reviewsUrl": "https://example.com/ornek-4/yorumlar"
+        }
+      },
+      "kartlar": [
+        "setcard"
+      ]
+    },
+    {
+      "turler": [
+        "döner",
+        "dönerci"
+      ],
+      "ozet": "**Uydurma Köşe Büfe Döner** [#] (5.0★ (6) · Örnek Mah. Uydurma Sk. No:1) , küçük bir büfedir. Paket servis sunar.",
+      "menu": null,
+      "yer": {
+        "id": "ornek-5",
+        "location": {
+          "latitude": 39.003,
+          "longitude": 35.002
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-5",
+          "reviewsUrl": "https://example.com/ornek-5/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "lahmacun",
+        "pide",
+        "pideci"
+      ],
+      "ozet": "**Uydurma Taş Fırın** [#] (4.5★ (640) · Örnek Mah. Uydurma Sk. No:1 · TRY_200-500) , odun ateşinde pişen ürünler sunan bir fırındır. Ziyaretçiler lahmacunun çıtır hamurunu övmektedir. Kuşbaşılı Pide de öne çıkan lezzetler arasındadır.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-6/menu",
+            "metin": "Lahmacun 110 TL\nKuşbaşılı Pide 290 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-6",
+        "location": {
+          "latitude": 38.992,
+          "longitude": 34.994
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-6",
+          "reviewsUrl": "https://example.com/ornek-6/yorumlar"
+        }
+      },
+      "kartlar": [
+        "pluxee",
+        "setcard",
+        "multinet"
+      ]
+    },
+    {
+      "turler": [
+        "kahvaltı",
+        "kafe"
+      ],
+      "ozet": "**Uydurma Bahçe Kahvaltı** [#] (4.3★ (870) · Örnek Mah. Uydurma Sk. No:1 · TRY_400-800) , bahçeli bir kahvaltı mekânıdır. Ziyaretçiler menemeni ve kaymağı çok sevmektedir. Hafta sonu bekleme süresi bir saati bulabilir.",
+      "menu": null,
+      "yer": {
+        "id": "ornek-7",
+        "location": {
+          "latitude": 39.016,
+          "longitude": 35.012
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-7",
+          "reviewsUrl": "https://example.com/ornek-7/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "köfte",
+        "köfteci"
+      ],
+      "ozet": "**Uydurma Uzak Köfteci** [#] (4.9★ (5000) · Örnek Mah. Uydurma Sk. No:1 · TRY_300-600) , ünlü bir köftecidir. Ziyaretçiler ızgara köfteyi övmektedir.",
+      "menu": null,
+      "yer": {
+        "id": "ornek-8",
+        "location": {
+          "latitude": 39.2,
+          "longitude": 35.2
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-8",
+          "reviewsUrl": "https://example.com/ornek-8/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "köfte",
+        "köfteci"
+      ],
+      "ozet": "**Uydurma Mahalle Köftecisi** [#] (4.2★ (415) · Örnek Mah. Uydurma Sk. No:1 · TRY_250-500) , esnaf lokantası havasında bir köftecidir. Ziyaretçiler piyazı köfteden daha çok övmektedir. Bazı ziyaretçiler köftenin yağlı olduğunu söylemektedir.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-9/menu",
+            "metin": "Izgara Köfte 320 TL\nPiyaz 130 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-9",
+        "location": {
+          "latitude": 38.996,
+          "longitude": 35.013
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-9",
+          "reviewsUrl": "https://example.com/ornek-9/yorumlar"
+        }
+      },
+      "kartlar": [
+        "multinet"
+      ]
+    },
+    {
+      "turler": [
+        "balık",
+        "balık restoranı"
+      ],
+      "ozet": "**Uydurma Liman Balık Evi** [#] (4.4★ (260) · Örnek Mah. Uydurma Sk. No:1 · TRY_700-1300) , küçük bir balık evidir. Ziyaretçiler karides güvecin defalarca sipariş edildiğini yazmaktadır. Menüde Hamsi Tava ve Balık Çorbası da bulunur.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-10/menu",
+            "metin": "Karides Güveç 480 TL\nHamsi Tava 420 TL\nBalık Çorbası 180 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-10",
+        "location": {
+          "latitude": 39.018,
+          "longitude": 34.98
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-10",
+          "reviewsUrl": "https://example.com/ornek-10/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "ev yemekleri"
+      ],
+      "ozet": "**Uydurma Anne Sofrası** [#] (4.6★ (720) · Örnek Mah. Uydurma Sk. No:1 · TRY_200-450) , günlük tencere yemekleri sunan bir lokantadır. Ziyaretçiler etli yaprak sarmayı çok beğenmektedir. Kuru fasulye her gün çıkar, ancak bazı ziyaretçiler fazla salçalı bulmaktadır.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-11/menu",
+            "metin": "Etli Yaprak Sarma 260 TL\nKuru Fasulye 160 TL\nPilav 80 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-11",
+        "location": {
+          "latitude": 39.005,
+          "longitude": 34.993
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-11",
+          "reviewsUrl": "https://example.com/ornek-11/yorumlar"
+        }
+      },
+      "kartlar": [
+        "pluxee",
+        "setcard"
+      ]
+    },
+    {
+      "turler": [
+        "hamburger",
+        "burger"
+      ],
+      "ozet": "**Uydurma Köz Burger** [#] (4.5★ (1530) · Örnek Mah. Uydurma Sk. No:1 · TRY_400-700) , kömür ateşinde burger yapan bir mekândır. Ziyaretçiler karamelize soğanlı burgeri övmektedir. Trüflü patates kızartmasını ise yağlı bulanlar vardır.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-12/menu",
+            "metin": "Karamelize Soğanlı Burger 430 TL\nKlasik Burger 370 TL\nTrüflü Patates Kızartması 190 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-12",
+        "location": {
+          "latitude": 38.985,
+          "longitude": 34.996
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-12",
+          "reviewsUrl": "https://example.com/ornek-12/yorumlar"
+        }
+      },
+      "kartlar": [
+        "pluxee"
+      ]
+    },
+    {
+      "turler": [
+        "pizza"
+      ],
+      "ozet": "**Uydurma Taş Pizza** [#] (4.6★ (890) · Örnek Mah. Uydurma Sk. No:1 · TRY_400-900) , odun fırınlı bir pizzacıdır. Öne çıkan lezzetleri arasında Margherita ve Dört Peynirli Pizza yer almaktadır.",
+      "menu": null,
+      "yer": {
+        "id": "ornek-13",
+        "location": {
+          "latitude": 39.011,
+          "longitude": 35.017
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-13",
+          "reviewsUrl": "https://example.com/ornek-13/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "tatlı",
+        "tatlıcı"
+      ],
+      "ozet": "**Uydurma Fıstık Tatlıcısı** [#] (4.8★ (1980) · Örnek Mah. Uydurma Sk. No:1 · TRY_150-400) , şerbetli tatlılarıyla bilinen bir tatlıcıdır. Ziyaretçiler havuç dilimi baklavanın bir daha gelme sebepleri olduğunu söylemektedir. Künefe de sıkça sipariş edilmektedir.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-14/menu",
+            "metin": "Havuç Dilimi Baklava 240 TL\nKünefe 220 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-14",
+        "location": {
+          "latitude": 38.997,
+          "longitude": 34.988
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-14",
+          "reviewsUrl": "https://example.com/ornek-14/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "kahvaltı"
+      ],
+      "ozet": "**Uydurma Çiçek Kahvaltı Evi** [#] (4.7★ (1110) · Örnek Mah. Uydurma Sk. No:1 · TRY_450-700) , serpme kahvaltı sunan bir mekândır. Ziyaretçiler pişinin sıcak gelmesini ve ev reçellerini övmektedir. Hafta sonu kalabalık olur.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-15/menu",
+            "metin": "Serpme Kahvaltı 520 TL\nPişi 90 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-15",
+        "location": {
+          "latitude": 39.013,
+          "longitude": 34.997
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-15",
+          "reviewsUrl": "https://example.com/ornek-15/yorumlar"
+        }
+      }
+    },
+    {
+      "turler": [
+        "kebap",
+        "kebapçı"
+      ],
+      "ozet": "**Uydurma Kervan Kebap** [#] (4.6★ (1820) · Örnek Mah. Uydurma Sk. No:1 · TRY_500-900) , kalabalık bir aile kebapçısıdır. Ziyaretçiler beyti sarmanın yoğurduna ve sosuna övgü yağdırmaktadır. Urfa Kebap ve Katmer de menüde yer alır.",
+      "menu": {
+        "fiyatVar": true,
+        "sayfalar": [
+          {
+            "kaynak": "https://example.com/ornek-16/menu",
+            "metin": "Beyti Sarma 560 TL\nUrfa Kebap 480 TL\nKatmer 260 TL"
+          }
+        ]
+      },
+      "yer": {
+        "id": "ornek-16",
+        "location": {
+          "latitude": 38.98,
+          "longitude": 35.018
+        },
+        "googleMapsLinks": {
+          "placeUrl": "https://example.com/ornek-16",
+          "reviewsUrl": "https://example.com/ornek-16/yorumlar"
+        }
+      }
+    }
+  ]
+}
