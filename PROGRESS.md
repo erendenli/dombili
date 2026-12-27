@@ -170,7 +170,7 @@ Senaryo onaylandıktan sonra video yeni ad, logo ve harita akışıyla yeniden �
 
 Ad "Karnım Zil Çalıyor"dan "Dombili"ye değişti; logodaki adam aynı, yazısı yenilendi. Önceki bölümlerdeki adlar aynı uygulamadır.
 
-Videoya Türkçe seslendirme (Supertonic 3, bilgisayarda çalışır; Windows'un kurulu sesi yapay bulunduğu için değiştirildi), klik ve tuş sesi eklendi. Müzik konuşma sırasında kısılır. Sahneler artık konuşma süresine göre `video/yap.js` ile dizilir. Gerçek verili ikinci video `npm run gercek` ile üretilir ve yalnızca `data/private/video/` içinde kalır: Google yanıtları depoya konmaz.
+Videoya Türkçe seslendirme (Supertonic 3, bilgisayarda çalışır; Windows'un kurulu sesi yapay bulunduğu için değiştirildi), klik ve tuş sesi eklendi. Müzik konuşma sırasında kısılır. Sahneler artık konuşma süresine göre `video/yap.js` ile dizilir. Gerçek verili ikinci video `npm run gercek` ile üretilir ve `data/private/video/` içine yazılır (depoya eklenmesi aşağıda).
 
 ### Kendi sesiyle seslendirme (kullanıcı isteği)
 
