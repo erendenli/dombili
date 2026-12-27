@@ -26,7 +26,7 @@ Günlük hayatında "nerede, ne yesem?" diye düşünenler. İlk kullanıcı ben
 - Mekân bilgisi Google'ın resmi servisinden alınır. Google sayfalarından toplu veri çekilmez.
 - Google'ın verdiği yorum özeti kullanılır. "Bu yemeği kaç kişi övdü" sayısı elde edilemez ve uydurulmaz.
 - Ev adresim gönderilmez, aramada yaklaşık bir nokta kullanılır. Konumum, zevkim ve gittiğim yerler yalnızca bilgisayarımda durur.
-- Herkese açık depoda yalnızca uydurma mekânlar ve yorumlar bulunur. Başkası uygulamayı anahtar almadan bu örnekle deneyebilir.
+- Herkese açık depodaki veri dosyalarında yalnızca uydurma mekânlar ve yorumlar bulunur; gerçek mekânlar yalnızca bir demo videosunda görünür. Başkası uygulamayı anahtar almadan bu örnekle deneyebilir.
 
 ## Kapsam dışı
 

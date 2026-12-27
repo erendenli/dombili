@@ -29,7 +29,7 @@ Dombili: çevredeki iyi mekânları ve orada yenecek en iyi yemeği bulan ajan. 
 
 ## Video
 
-`cd video && npm install && npm run prepare-assets && npm run render`. Depodaki videonun ekranları yalnızca örnek veriden çekilir. Konuşma metni `video/anlatim.json` dosyasındadır; ses Supertonic 3 ile üretilir, kurulumu `video/seslendir.py` başında yazar. `npm run gercek` gerçek veriyle ikinci bir video üretir, çıktısı `data/private/video/` dışına taşınmaz. Yeni video üretmeden önce sahneleri ve altyazıları kullanıcıya onaylat.
+`cd video && npm install && npm run prepare-assets && npm run render`. `docs/demo.mp4` ve ekran görüntüleri yalnızca örnek veriden çekilir. Tek istisna, kullanıcının isteğiyle eklenen `docs/demo-gercek.mp4`; yenisini kullanıcı istemeden depoya koyma ve önce kayıtlı konumun görünmediğini kontrol et. Konuşma metni `video/anlatim.json` dosyasındadır; ses Supertonic 3 ile üretilir, kurulumu `video/seslendir.py` başında yazar. `npm run gercek` gerçek veriyle ikinci bir video üretir, çıktısı `data/private/video/` dışına taşınmaz. Yeni video üretmeden önce sahneleri ve altyazıları kullanıcıya onaylat.
 
 ## Kurallar
 

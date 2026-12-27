@@ -4,11 +4,13 @@
 
 Çevrenizdeki iyi mekânları ve **orada yenecek en iyi yemeği** söyleyen ajan. Google Haritalar'daki yorum özetlerini okur, övülen yemeği seçer, bulabilirse restoranın kendi menüsünden fiyatını gösterir.
 
-**[Demo videosu](docs/demo.mp4)** (62 saniye, seslendirmeli, HyperFrames ile yapay zekâ hazırladı)
+**[Demo videosu: gerçek mekânlarla](docs/demo-gercek.mp4)** (50 saniye) · **[Bütün özellikler, örnek veriyle](docs/demo.mp4)** (62 saniye: yemek önerisi, soru kutusu, hafıza ve ölçüm sonucu)
+
+İki videoyu da HyperFrames ile yapay zekâ hazırladı; anlatan proje sahibi.
 
 ![Mekân kartları ve "Burada bunu ye" önerisi](video/assets/fiyat.png)
 
-Depodaki bütün mekânlar, yorumlar ve fiyatlar uydurmadır.
+Depodaki veri dosyalarında, testlerde ve ekran görüntülerinde bütün mekânlar, yorumlar ve fiyatlar uydurmadır. Yalnızca `docs/demo-gercek.mp4` gerçek mekânları gösterir (Google Haritalar, 27 Aralık 2026).
 
 ## Çalıştırma
 

@@ -175,3 +175,7 @@ Videoya Türkçe seslendirme (Supertonic 3, bilgisayarda çalışır; Windows'un
 ### Kendi sesiyle seslendirme (kullanıcı isteği)
 
 Kullanıcı videoyu kendi sesiyle anlatmak istedi. `video/kayit.js` cümleleri tek tek kaydettirir (`npm run kayit`), `--yerlestir` seçeneği videoya hazırlar. Ham kayıtlar `data/private/sesim/` içinde kalır; depoya yalnızca bitmiş video girer.
+
+### Gerçek verili video depoda (kullanıcı kararı)
+
+Kullanıcı gerçek verili videonun kendi sesiyle GitHub'da yer almasını istedi: `docs/demo-gercek.mp4`. Önceki "yalnızca örnek veri" kararı yalnız bu video için değişti; veri dosyaları, testler ve ekran görüntüleri uydurma kalır. Yayından önce karelerde anahtar, adres ve kayıtlı konum olmadığına, uzaklıkların ilçe merkezinden ölçüldüğüne bakıldı. Claude anahtarı olmadığı için bu videoda yemek önerisi ve soru kutusu yoktur; onları örnek verili `docs/demo.mp4` gösterir.
